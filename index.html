@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BookBloom</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Welcome to BookBloom</h1>
+  <p class="sub">Your IT and MCA bookshelf. Track what you want to read, are reading, and have finished.</p>
+
+  <div class="add">
+    <input id="title" placeholder="Book title">
+    <input id="author" placeholder="Author">
+    <select id="cat" aria-label="Category"><option>IT</option><option>MCA</option></select>
+    <button id="addBtn" type="button">Add book</button>
+  </div>
+
+  <div class="chips" id="chips">
+    <button type="button" class="chip on" data-c="all">All</button>
+    <button type="button" class="chip" data-c="IT">IT</button>
+    <button type="button" class="chip" data-c="MCA">MCA</button>
+  </div>
+
+  <div class="tools">
+    <input id="q" placeholder="Search books">
+    <select id="filter" aria-label="Filter by status">
+      <option value="all">All status</option>
+      <option value="want">Want to read</option>
+      <option value="reading">Reading</option>
+      <option value="done">Finished</option>
+    </select>
+  </div>
+
+  <ul id="list"></ul>
+  <div class="count" id="count"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
